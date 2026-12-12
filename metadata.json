@@ -1,0 +1,6 @@
+{
+  "name": "오늘 뭐 먹지? - 점심·저녁 메뉴 룰렛",
+  "description": "점심과 저녁 시간대별 메뉴를 손쉽게 고를 수 있는 인터랙티브 메뉴 추천 룰렛 웹 애플리케이션",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
